@@ -15,7 +15,7 @@ int main() {
            {
                cout<<j<<endl;
                n=n-1;
-               continue;
+               break;
                
            }
      }
